@@ -33,6 +33,6 @@ The person who says it cannot be done should not interrupt the person who is doi
 ### most of the time, i dont give a fuck. do what the fuck you want to public license.
 #### if any of my projects are unlicensed and have been unlicensed for months, it means anyone can use them. i really dont give a fuck.
 
-## wanna see more of me and what i do? go to [humanglobalist](https://github.com/humanglobalist) or [My Noiz account](https://noiz.bio/kiwihtml)
+## wanna see more of me and what i do? go to [My Noiz account](https://noiz.bio/kiwihtml)
 
 i actually made a joke, its bad, but its a joke: why do communists love minesweeper? because they get to place down red flags
