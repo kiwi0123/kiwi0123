@@ -1,6 +1,6 @@
 # du förstår inte. jag behöver mer kunskap. jag är bokstavligen nikolas tesla.
 
-<img src="N.Tesla.JPG" width="200"> <img src="images (2).jpeg" width="200"> <img src="Teslathinker.jpg" width="200"> <img src="images (3).jpeg" width="200">
+<img src="nt/N.Tesla.JPG" width="200"> <img src="nt/images (2).jpeg" width="200"> <img src="nt/Teslathinker.jpg" width="200"> <img src="nt/images (3).jpeg" width="200">
 
 ## Citat du kommer att behöva
 Falla sju gånger, res dig åtta. –Japanskt ordspråk
