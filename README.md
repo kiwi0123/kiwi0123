@@ -24,10 +24,8 @@ The person who says it cannot be done should not interrupt the person who is doi
 
 [CoE. a project to unite humanity.](https://github.com/humanglobalist/citizenofearth)
 
-<a href="https://github.com/">
-  <img src="https://www.reddit.com/r/hopeposting/comments/1ncg108/billions_must_hope/" width="300">
-  <img src="https://raw.githubusercontent.com/kiwi0123/kiwi0123/main/love-harmony.gif" width="300">
-  <img src="uni-earth.png" width="300">
+<a>
+  <img src="banner.jpeg" width="1000">
 </a>
 
 ### most of the time, i dont give a fuck. do what the fuck you want to public license.
