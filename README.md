@@ -18,7 +18,7 @@ The person who says it cannot be done should not interrupt the person who is doi
 
 ## known as kiwi on the internet. tho that only applies if i am known. which i am not(make me famous)
 
-### these are my account projects on my main account(this is only my school account):
+### these are my account projects on my main account:
 
 [Navi. this project  is a browser(kinda) i made](https://github.com/humanglobalist/navi-browser)
 
